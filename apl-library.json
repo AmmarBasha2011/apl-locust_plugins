@@ -1,0 +1,20 @@
+{
+  "name": "locust_plugins",
+  "package": "locust-plugins",
+  "version": "1.0.0",
+  "title": "مكتبة locust_plugins — مكتبة locust_plugins للغة APL للغة APL",
+  "description": "مكتبة locust_plugins للغة APL. كلمات عربية للغة APL تلف حزمة locust_plugins.",
+  "entry": "locust_plugins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "locust-plugins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "locust_plugins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-locust_plugins"
+}
