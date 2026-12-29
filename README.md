@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة locust_plugins للغة APL
 
 مكتبة locust_plugins للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `locust_plugins`.
